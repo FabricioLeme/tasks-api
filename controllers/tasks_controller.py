@@ -36,3 +36,4 @@ class TaskController:
     @staticmethod
     async def update_task(session: Session, id: int, task: TaskUpdate):
         return await TaskServices.update_task(session, id, task)
+    
